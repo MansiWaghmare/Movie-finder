@@ -1,7 +1,7 @@
 import React, { useContext, useEffect, useState } from "react";
 
 
-const API_URL = `http://www.omdbapi.com/?apikey=54a31fef&s`
+const API_URL = `https://www.omdbapi.com/?apikey=54a31fef`
 const AppContext = React.createContext();
 const AppProvider = ({children}) => {
     const[isLoading, setLoading] = useState(true);
